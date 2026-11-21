@@ -2,22 +2,19 @@
 from fastapi import FastAPI
 
 app = FastAPI(
-    title="AI Shop Automation",
-    description="AI-powered WhatsApp Shop Assistant",
+    title="AI WhatsApp Shop Agent",
+    description="AI-powered WhatsApp shop automation",
     version="1.0.0"
 )
-
 
 @app.get("/")
 def home():
     return {
-        "status": "success",
-        "message": "AI Shop Automation is running!"
+        "message": "AI WhatsApp Shop Agent is running!"
     }
 
-
 @app.get("/health")
-def health_check():
+def health():
     return {
         "status": "healthy"
     }
